@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escape Tsunami Store</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: white;
+}
+
+/* ===== LOADER ===== */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+#loader::after {
+  content: "";
+  width: 50px;
+  height: 50px;
+  border: 5px solid #22c55e;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ===== HEADER ===== */
+header {
+  min-height: 100vh;
+  background: url("bg.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  position: relative;
+}
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+.header-content {
+  position: relative;
+  max-width: 500px;
+  animation: fadeUp 1s ease;
+}
+header h1 {
+  font-size: 48px;
+}
+header p {
+  font-size: 20px;
+  color: #cbd5f5;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #22c55e;
+  color: black;
+  padding: 14px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(34,197,94,0.4);
+}
+
+/* ===== PRODUCTS ===== */
+section {
+  padding: 80px 40px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(34,197,94,0.4);
+}
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.price {
+  color: #22c55e;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+  border-top: 1px solid #1e293b;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  header {
+    padding: 80px 20px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="loader"></div>
+
+<header>
+  <div class="header-content">
+    <h1>Escape Tsunami</h1>
+    <p>متجر بيع أشياء الماب – تسليم داخل اللعبة</p>
+    <a href="#shop" class="btn">تصفح المنتجات</a>
+  </div>
+</header>
+
+<section id="shop">
+  <h2 style="text-align:center;margin-bottom:40px;">🛒 المنتجات</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="brainrot.png">
+      <h3>Brainrot</h3>
+      <p>داخل لعبة Escape Tsunami</p>
+      <div class="price">50 جنيه</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+      <img src="800.png">
+      <h3>Brainrot</h3>
+      <p>داخل لعبة steal a brainrots</p>
+      <div class="price">50$</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+      
+      
+      
+    </div>
+    <div class="card">
+      <img src="strawberry elephant.png">
+      <h3>Brainrot</h3>
+      <p>دخل لعبه steal a brainrot</p>
+      <div class="price">5000 جنيه</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+      <img src="600.png">
+      <h3>Brainrot</h3>
+      <p>دخل لعبه steal a brainrot</p>
+      <div class="price">150$  </div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+    
+    </div>
+    <div class="card">
+      
+       <img src="200.png">
+      <h3>Brainrot</h3>
+      <p>دخل لعبه steal a brainrot</p>
+      <div class="price">1000 جنيه</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+      <img src="300.png">
+      <h3>Brainrot</h3>
+      <p>دخل لعبه steal a brainrot</p>
+      <div class="price">10$</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">اشتري الآن</a>
+    </div>
+    </div>
+    <div class="card">
+      <img src="500.png">
+      <h3>Brainrot</h3>
+     <p>دخل لعبه steal a brainrot</p>
+      <div class="price">trad brainrot</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">trad</a>
+      <img src="Annotation 2026-01-28 111703.png">
+      <h3>Brainrot</h3>
+      <p>دخل لعبه Escape Tsunami For Brainrots!</p>
+      <div class="price">trad brainrots</div>
+      <a class="btn" href="https://discord.com/channels/1465823778922827919/1465979453665575026">trad</a>
+  </div>
+</section>
+
+
+</div>>
+  © 2026 Escape Tsunami Store • التواصل عبر ديسكورد
+</footer>
+
+<script>
+window.addEventListener("load", () => {
+  document.getElementById("loader").style.display = "none";
+});
+</script>
+
+</body>
+</html>
